@@ -8,4 +8,4 @@ Working everyday to be better</p>
 💬  Feel free to reach out to me for some interesting discussion.<br>
 ✉️  You can shoot me an email at anthony.moutafian.work@gmail.com ! I'll try to respond as soon as I can.</p>
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,react,linkedin,vscode,figma,git,github,vercel,sass,npm,postman,windows,bootstrap,tailwind,mongodb,vite,nodejs,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,react,linkedin,vscode,figma,git,github,vercel,sass,npm,postman,windows,bootstrap,tailwind,mongodb,vite,nodejs,express)](https://skillicons.dev)
